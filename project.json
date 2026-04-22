@@ -1,0 +1,25 @@
+{
+  "overview": "SentientEdge is a real-time Sentiment Analysis and Competitive Intelligence Dashboard built with React. It simulates live brand monitoring across social platforms with 7 fully-featured pages including live feeds, competitor analysis, pricing intelligence, and an AI chat assistant.",
+  "features": [
+    "Real-time brand sentiment tracking with live score updates every 5 seconds",
+    "7-page dashboard: Dashboard, Live Feed, Competitors, Pricing, Alerts, Reports, AI Insights",
+    "Competitor analysis with heatmaps, SWOT snapshots, and campaign tracking",
+    "Pricing intelligence with 90-day history, scatter correlation, and AI recommendations",
+    "Live social feed with platform filtering, sentiment badges, and virality scores",
+    "AI chat interface with keyword-matched contextual responses",
+    "Alert system with severity tiers, snooze, and customizable settings",
+    "Report builder with scheduled reports and live preview",
+    "Mint/green color theme with count-up animations, smooth transitions, and loading skeletons"
+  ],
+  "category": "analytics",
+  "tags": [
+    "dashboard",
+    "sentiment-analysis",
+    "competitive-intelligence",
+    "recharts",
+    "react",
+    "real-time",
+    "analytics"
+  ],
+  "last_updated": "2026-04-22T15:30:32.810Z"
+}
